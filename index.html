@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cine-Search Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎬 Cine-Search Pro</h1>
+
+  <div id="search-container">
+    
+    <div id="left-panel">
+      <input type="text" id="search-input" placeholder="Search movies...">
+      <ul id="result-list"></ul>
+    </div>
+
+    <div id="detail-panel"></div>
+
+  </div>
+
+  <template id="movie-card-template">
+    <li class="movie-card">
+      <img class="card-poster" src="" alt="">
+      <span class="card-title"></span>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

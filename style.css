@@ -1,0 +1,141 @@
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+/* Spinner element */
+#search-container::after {
+  content: '';
+  display: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #ccc;
+  border-top-color: #333;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+/* Only show spinner when data-loading is true */
+#search-container[data-loading="true"]::after {
+  display: block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.movie-card.active {
+  background-color: #ddd;
+  cursor: pointer;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #141414;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #e50914;
+}
+
+#search-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  gap: 20px;
+}
+
+#left-panel {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  flex-shrink: 0;
+}
+
+#search-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background: #333;
+  color: #fff;
+}
+
+#result-list {
+  list-style: none;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.movie-card {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  cursor: pointer;
+}
+
+.movie-card:hover, .movie-card.active {
+  background: #333;
+}
+
+.highlight {
+  background: #e50914;
+  font-weight: bold;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+#detail-panel {
+  flex: 1;
+  background: #1c1c1c;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#detail-panel p {
+  line-height: 1.6;
+}
+
+#detail-panel a {
+  display: block;
+  color: #e50914;
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+#detail-panel a:hover {
+  text-decoration: underline;
+}
+
+/* Spinner */
+#search-container[data-loading="true"]::after {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #555;
+  border-top-color: #e50914;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
